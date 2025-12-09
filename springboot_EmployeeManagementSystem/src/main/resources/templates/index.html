@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link th:href="@{/css/style.css}" rel="stylesheet"/>
+
+    <!-- Background Fix -->
+  <body th:style="'background-image: url(' + @{/images/index23.jpg} + '); 
+                 background-size: cover;
+                 background-position: center;
+                 background-repeat: no-repeat;
+                 min-height: 100vh;
+                 color: #333;
+                 display: flex;
+                 flex-direction: column;'">
+  
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Employee Management System</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" th:href="@{/index}">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/reg}">Insert</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/details}">View</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" th:href="@{/deleteform}">Delete</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="container my-4">
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <h2 class="display-4-edit text-light">EMPLOYEE MANAGEMENT SYSTEM</h2>
+            </div>
+        </div>
+
+        <div class="row my-4">
+            <div class="col-md-4 text-center">
+                <a class="btn btn-primary btn-lg" th:href="@{/reg}">Insert Employee</a>
+            </div>
+            <div class="col-md-4 text-center">
+                <a class="btn btn-success btn-lg" th:href="@{/details}">View Employees</a>
+            </div>
+            <div class="col-md-4 text-center">
+                <a class="btn btn-danger btn-lg" th:href="@{/deleteform}">Delete Employee</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center text-white bg-dark py-2 mt-auto">
+        <p class="mb-0">&copy; 2025 Employee Management System</p>
+    </footer>
+</body>
+</html>
